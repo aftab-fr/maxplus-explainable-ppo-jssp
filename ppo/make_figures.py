@@ -79,14 +79,6 @@ def ablation_panel(ax, key, title):
     ax.set_title(title); ax.grid(axis='x', visible=False)
 
 
-def fig_ablation():
-    fig, axes = plt.subplots(1, 2, figsize=(5.2, 2.3), sharey=False)
-    for ax, (key, title) in zip(axes, ABL_PANELS):
-        ablation_panel(ax, key, title)
-    axes[0].set_ylabel('Mean gap, ta01-ta40 (%)\none dot per training seed')
-    save(fig, 'fig_ablation')
-
-
 # ---------------------------------------------------------------- 3. time vs quality
 def fig_time_quality():
     ns = names(1, 40)
@@ -149,12 +141,6 @@ def training_panel(ax):
     ax.legend(loc='upper right')
 
 
-def fig_training():
-    fig, ax = plt.subplots(figsize=(4.6, 2.5))
-    training_panel(ax)
-    save(fig, 'fig_training')
-
-
 # ---------------------------------------------------------------- 2+5. Figure 3: ablation and training in one row
 def fig_mask():
     fig = plt.figure(figsize=(7.0, 2.5))
@@ -207,4 +193,4 @@ def fig_gantt():
 
 
 if __name__ == '__main__':
-    fig_gap_by_size(); fig_ablation(); fig_time_quality(); fig_generalisation(); fig_training(); fig_mask(); fig_gantt()
+    fig_gap_by_size(); fig_time_quality(); fig_generalisation(); fig_mask(); fig_gantt()
