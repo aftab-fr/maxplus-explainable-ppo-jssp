@@ -1,0 +1,85 @@
+method,group,mean_gap,n
+PPO greedy, Max-Plus,15x15,15.33,30
+PPO greedy, Max-Plus,20x15,16.75,30
+PPO greedy, Max-Plus,20x20,16.39,30
+PPO greedy, Max-Plus,30x15,20.44,30
+PPO greedy, Max-Plus,All,17.23,120
+PPO sampling, Max-Plus,15x15,7.86,30
+PPO sampling, Max-Plus,20x15,9.67,30
+PPO sampling, Max-Plus,20x20,8.64,30
+PPO sampling, Max-Plus,30x15,13.67,30
+PPO sampling, Max-Plus,All,9.96,120
+PPO greedy, structural,15x15,20.74,30
+PPO greedy, structural,20x15,21.43,30
+PPO greedy, structural,20x20,22.30,30
+PPO greedy, structural,30x15,22.41,30
+PPO greedy, structural,All,21.72,120
+PPO sampling, structural,15x15,9.44,30
+PPO sampling, structural,20x15,11.58,30
+PPO sampling, structural,20x20,11.67,30
+PPO sampling, structural,30x15,13.82,30
+PPO sampling, structural,All,11.63,120
+Randomised FIFO, same budget,15x15,19.20,30
+Randomised FIFO, same budget,20x15,23.61,30
+Randomised FIFO, same budget,20x20,23.79,30
+Randomised FIFO, same budget,30x15,24.58,30
+Randomised FIFO, same budget,All,22.79,120
+Randomised FIFO, same time,15x15,16.29,30
+Randomised FIFO, same time,20x15,21.41,30
+Randomised FIFO, same time,20x20,21.18,30
+Randomised FIFO, same time,30x15,23.11,30
+Randomised FIFO, same time,All,20.50,120
+Random in mask, same budget,15x15,25.12,30
+Random in mask, same budget,20x15,31.35,30
+Random in mask, same budget,20x20,31.59,30
+Random in mask, same budget,30x15,31.88,30
+Random in mask, same budget,All,29.98,120
+FIFO,15x15,23.94,30
+FIFO,20x15,31.43,30
+FIFO,20x20,27.39,30
+FIFO,30x15,31.21,30
+FIFO,All,28.49,120
+MWKR,15x15,26.90,30
+MWKR,20x15,28.59,30
+MWKR,20x20,27.90,30
+MWKR,30x15,31.18,30
+MWKR,All,28.64,120
+CP-SAT,15x15,0.02,10
+CP-SAT,20x15,1.03,10
+CP-SAT,20x20,1.41,10
+CP-SAT,30x15,2.21,10
+CP-SAT,All,1.17,40
+CP-SAT (1 s, like PPO greedy),15x15,4.80,10
+CP-SAT (1 s, like PPO greedy),20x15,12.41,10
+CP-SAT (1 s, like PPO greedy),20x20,11.55,10
+CP-SAT (1 s, like PPO greedy),30x15,16.20,10
+CP-SAT (1 s, like PPO greedy),All,11.24,40
+CP-SAT (same time as PPO sampling),15x15,0.11,10
+CP-SAT (same time as PPO sampling),20x15,1.79,10
+CP-SAT (same time as PPO sampling),20x20,2.62,10
+CP-SAT (same time as PPO sampling),30x15,3.41,10
+CP-SAT (same time as PPO sampling),All,1.98,40
+PPO greedy, Max-Plus [large],30x20,21.23,30
+PPO greedy, Max-Plus [large],50x15,13.80,30
+PPO greedy, Max-Plus [large],50x20,13.84,30
+PPO greedy, Max-Plus [large],100x20,7.86,30
+PPO sampling (100), Max-Plus [large],30x20,16.57,30
+PPO sampling (100), Max-Plus [large],50x15,11.34,30
+PPO sampling (100), Max-Plus [large],50x20,12.05,30
+PPO sampling (100), Max-Plus [large],100x20,6.64,30
+Randomised FIFO (100) [large],30x20,31.72,30
+Randomised FIFO (100) [large],50x15,18.20,30
+Randomised FIFO (100) [large],50x20,22.32,30
+Randomised FIFO (100) [large],100x20,11.49,30
+Random in mask (100) [large],30x20,39.88,30
+Random in mask (100) [large],50x15,23.06,30
+Random in mask (100) [large],50x20,29.69,30
+Random in mask (100) [large],100x20,14.89,30
+FIFO [large],30x20,31.19,30
+FIFO [large],50x15,20.67,30
+FIFO [large],50x20,23.93,30
+FIFO [large],100x20,13.57,30
+MWKR [large],30x20,33.61,30
+MWKR [large],50x15,23.53,30
+MWKR [large],50x20,24.73,30
+MWKR [large],100x20,12.12,30

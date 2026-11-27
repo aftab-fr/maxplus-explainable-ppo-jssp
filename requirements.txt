@@ -1,0 +1,6 @@
+# Versions used for all experiments (Python 3.11.9, CPU only)
+torch==2.15.0          # CPU build; only needed to train or evaluate policies (ppo/ppo_pilot.py)
+numpy==2.2.1
+ortools==9.15.6755     # CP-SAT reference runs
+matplotlib==3.10.0     # figures
+scipy                  # Wilcoxon tests in the ICAART analysis (analyze.py)

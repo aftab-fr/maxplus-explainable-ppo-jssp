@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Exact Explanations for Deep Reinforcement Learning Schedulers via Max-Plus Algebra: code and results"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-27"
+authors:
+  - family-names: Uddin
+    given-names: Md Aftab
+    orcid: "https://orcid.org/0009-0005-6347-5569"
+    affiliation: "M-Plus Group; Université Marie et Louis Pasteur, UTBM, CNRS, Institut FEMTO-ST"
+  - family-names: Rahman
+    given-names: Sheikh Shah Mohammad Motiur
+    orcid: "https://orcid.org/0000-0001-5278-5186"
+    affiliation: "Department of Neuroscience, University of Montreal"
+  - family-names: Gaber
+    given-names: Jaafar
+    affiliation: "Université Marie et Louis Pasteur, UTBM, CNRS, Institut FEMTO-ST"
+  - family-names: Petitjean
+    given-names: Pierre
+    affiliation: "M-Plus Group"
+  - family-names: Cortinovis
+    given-names: François
+    affiliation: "M-Plus Group"
+keywords:
+  - job shop scheduling
+  - deep reinforcement learning
+  - max-plus algebra
+  - action masking
+  - counterfactual explanations
+  - explainable AI

@@ -1,0 +1,202 @@
+{
+ "ta01": {
+  "budget": 9364,
+  "randomised_fifo_equal_time": 1420,
+  "time": 51.044549226760864
+ },
+ "ta02": {
+  "budget": 10561,
+  "randomised_fifo_equal_time": 1416,
+  "time": 64.24931907653809
+ },
+ "ta03": {
+  "budget": 10959,
+  "randomised_fifo_equal_time": 1415,
+  "time": 66.8336923122406
+ },
+ "ta04": {
+  "budget": 10698,
+  "randomised_fifo_equal_time": 1426,
+  "time": 65.17339181900024
+ },
+ "ta05": {
+  "budget": 10659,
+  "randomised_fifo_equal_time": 1431,
+  "time": 64.926837682724
+ },
+ "ta06": {
+  "budget": 10920,
+  "randomised_fifo_equal_time": 1426,
+  "time": 68.66317963600159
+ },
+ "ta07": {
+  "budget": 10092,
+  "randomised_fifo_equal_time": 1410,
+  "time": 63.419272661209106
+ },
+ "ta08": {
+  "budget": 9799,
+  "randomised_fifo_equal_time": 1407,
+  "time": 55.259939670562744
+ },
+ "ta09": {
+  "budget": 10585,
+  "randomised_fifo_equal_time": 1516,
+  "time": 59.24399662017822
+ },
+ "ta10": {
+  "budget": 10801,
+  "randomised_fifo_equal_time": 1444,
+  "time": 61.669269323349
+ },
+ "ta11": {
+  "budget": 9351,
+  "randomised_fifo_equal_time": 1653,
+  "time": 85.61027503013611
+ },
+ "ta12": {
+  "budget": 9138,
+  "randomised_fifo_equal_time": 1659,
+  "time": 91.71713519096375
+ },
+ "ta13": {
+  "budget": 9812,
+  "randomised_fifo_equal_time": 1662,
+  "time": 96.53923225402832
+ },
+ "ta14": {
+  "budget": 9003,
+  "randomised_fifo_equal_time": 1605,
+  "time": 88.01390361785889
+ },
+ "ta15": {
+  "budget": 9224,
+  "randomised_fifo_equal_time": 1645,
+  "time": 90.54183197021484
+ },
+ "ta16": {
+  "budget": 8900,
+  "randomised_fifo_equal_time": 1664,
+  "time": 89.1368088722229
+ },
+ "ta17": {
+  "budget": 8962,
+  "randomised_fifo_equal_time": 1757,
+  "time": 88.37271022796631
+ },
+ "ta18": {
+  "budget": 9056,
+  "randomised_fifo_equal_time": 1687,
+  "time": 89.75008583068848
+ },
+ "ta19": {
+  "budget": 9176,
+  "randomised_fifo_equal_time": 1639,
+  "time": 91.8723418712616
+ },
+ "ta20": {
+  "budget": 8932,
+  "randomised_fifo_equal_time": 1615,
+  "time": 89.10424184799194
+ },
+ "ta21": {
+  "budget": 9760,
+  "randomised_fifo_equal_time": 1988,
+  "time": 128.8683557510376
+ },
+ "ta22": {
+  "budget": 9403,
+  "randomised_fifo_equal_time": 1912,
+  "time": 126.24736189842224
+ },
+ "ta23": {
+  "budget": 9056,
+  "randomised_fifo_equal_time": 1892,
+  "time": 116.19822120666504
+ },
+ "ta24": {
+  "budget": 9387,
+  "randomised_fifo_equal_time": 1951,
+  "time": 126.89848923683167
+ },
+ "ta25": {
+  "budget": 9210,
+  "randomised_fifo_equal_time": 1956,
+  "time": 114.47410321235657
+ },
+ "ta26": {
+  "budget": 9129,
+  "randomised_fifo_equal_time": 2004,
+  "time": 122.65343523025513
+ },
+ "ta27": {
+  "budget": 10742,
+  "randomised_fifo_equal_time": 2044,
+  "time": 143.36456441879272
+ },
+ "ta28": {
+  "budget": 9233,
+  "randomised_fifo_equal_time": 1971,
+  "time": 123.49808812141418
+ },
+ "ta29": {
+  "budget": 10418,
+  "randomised_fifo_equal_time": 1984,
+  "time": 141.15881514549255
+ },
+ "ta30": {
+  "budget": 8760,
+  "randomised_fifo_equal_time": 1903,
+  "time": 118.73262166976929
+ },
+ "ta31": {
+  "budget": 8504,
+  "randomised_fifo_equal_time": 2141,
+  "time": 173.9220004081726
+ },
+ "ta32": {
+  "budget": 8646,
+  "randomised_fifo_equal_time": 2283,
+  "time": 175.25816869735718
+ },
+ "ta33": {
+  "budget": 8899,
+  "randomised_fifo_equal_time": 2271,
+  "time": 185.0320692062378
+ },
+ "ta34": {
+  "budget": 9294,
+  "randomised_fifo_equal_time": 2288,
+  "time": 192.1978497505188
+ },
+ "ta35": {
+  "budget": 8811,
+  "randomised_fifo_equal_time": 2264,
+  "time": 178.72858572006226
+ },
+ "ta36": {
+  "budget": 8483,
+  "randomised_fifo_equal_time": 2256,
+  "time": 171.5845832824707
+ },
+ "ta37": {
+  "budget": 8594,
+  "randomised_fifo_equal_time": 2153,
+  "time": 176.76505279541016
+ },
+ "ta38": {
+  "budget": 8846,
+  "randomised_fifo_equal_time": 2079,
+  "time": 179.30541014671326
+ },
+ "ta39": {
+  "budget": 9995,
+  "randomised_fifo_equal_time": 2180,
+  "time": 201.83662962913513
+ },
+ "ta40": {
+  "budget": 8826,
+  "randomised_fifo_equal_time": 2102,
+  "time": 181.58516311645508
+ }
+}
